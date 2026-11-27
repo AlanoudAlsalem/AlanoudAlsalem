@@ -74,23 +74,6 @@ Check out the [project repository](https://github.com/AlanoudAlsalem/Sair)
 
 </div>
 
-
-### Interactive STEM Visualization
-<div align="center">
-
-<img src="https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white"> <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"> <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white">
-
-</div>
-
-* An interactive e-publishing platform for STEM exercises: students adjust circuit parameters and watch the solutions, phasor diagrams and equations update in real time.
-
-<div align="center">
-
-Check out the [project repository](https://github.com/AlanoudAlsalem/interactive_visualization)
-
-</div>
-
-
 ### A Comparaison of ML Models for Breast Cancer Diagnosis Using the WDBC Dataset
 
 <div align="center">
